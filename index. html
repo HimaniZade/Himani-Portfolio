@@ -1,0 +1,102 @@
+<link rel="stylesheet" href="./style.css"> 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himani Zade | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2>Himani.</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h1>Hello, I'm Himani Zade</h1>
+        <h3>Computer Science Engineering Student</h3>
+        <p>I am passionate about Web Development,
+        Programming and Artificial Intelligence.</p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a third-year B.Tech Computer Science
+        student. I enjoy learning new technologies
+        and building creative projects.</p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <ul>
+            <li>Python</li>
+            <li>Java</li>
+            <li>C++</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Basic AI/ML</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+    
+<section id="projects">
+  <section id="projects" style="background:#eaf2f8; padding:40px 5%; text-align:center;">
+
+    <h2 style="color:#142d4e; margin-bottom:25px;">
+        My Projects
+    </h2>
+
+    <div style="background:white; padding:25px; margin:20px auto; max-width:600px; border:1px solid #ddd; border-radius:15px; box-shadow:0 5px 15px #ccc; text-align:left;">
+        <h3 style="color:#267b91;">Banking System</h3>
+        <p>A banking management project using Python.</p>
+    </div>
+
+    <div style="background:white; padding:25px; margin:20px auto; max-width:600px; border:1px solid #ddd; border-radius:15px; box-shadow:0 5px 15px #ccc; text-align:left;">
+        <h3 style="color:#267b91;">Urban Waste Watch</h3>
+        <p>A smart waste management web project.</p>
+    </div>
+
+    <div style="background:white; padding:25px; margin:20px auto; max-width:600px; border:1px solid #ddd; border-radius:15px; box-shadow:0 5px 15px #ccc; text-align:left;">
+        <h3 style="color:#267b91;">Library Management System</h3>
+        <p>A system to manage books, issue books and return records.</p>
+    </div>
+
+    <div style="background:white; padding:25px; margin:20px auto; max-width:600px; border:1px solid #ddd; border-radius:15px; box-shadow:0 5px 15px #ccc; text-align:left;">
+        <h3 style="color:#267b91;">Student Management System</h3>
+        <p>A system to manage student details and academic records.</p>
+    </div>
+
+</section>
+
+    
+
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: Himahizade3105@gmail.com</p>
+        <p>Location: India</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Himani Zade. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
